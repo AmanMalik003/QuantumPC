@@ -35,48 +35,6 @@ function Home() {
   return (
     <div style={{ backgroundColor: 'var(--color-bg-base)', overflow: 'hidden' }}>
       
-      {/* Prebuilt Gaming PC / Custom Quotation Banner Section */}
-      <section style={{ padding: '3rem 0', textAlign: 'center' }}>
-        <div className="container">
-          <motion.h2 
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            style={{ fontSize: '2rem', marginBottom: '2rem', color: 'white' }}
-          >
-            Prebuilt Gaming PC
-          </motion.h2>
-          
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-            className="promo-banner"
-          >
-            <div className="promo-banner-content" style={{ textAlign: 'left' }}>
-              <motion.h1 
-                initial={{ opacity: 0, x: -30 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
-                style={{ fontSize: '3.5rem', lineHeight: '1.1', marginBottom: '1.5rem', textTransform: 'uppercase', color: 'white' }}
-              >
-                LOOKING FOR A<br />
-                <span style={{ color: 'white' }}>CUSTOM QUOTATION?</span>
-              </motion.h1>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.8 }}
-              >
-                <Link to="/builder" className="btn btn-yellow" style={{ padding: '1rem 2rem', fontSize: '1.125rem' }}>
-                  CLICK HERE TO KNOW MORE
-                </Link>
-              </motion.div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
       {/* Gamer's Paradise Image Grid Section */}
       <section style={{ padding: '6rem 0' }}>
         <motion.div 

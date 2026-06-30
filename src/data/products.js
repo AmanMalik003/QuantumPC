@@ -41,7 +41,7 @@ export const products = [
     category: 'gpu',
     brand: 'NVIDIA',
     price: 1599.99,
-    image: 'https://images.unsplash.com/photo-1678129598285-80f4fbc51dfd?auto=format&fit=crop&q=80&w=400',
+    image: '/images/media__1782841610015.png',
     specs: {
       vram: '24GB GDDR6X',
       length: '304mm',
@@ -87,7 +87,7 @@ export const products = [
     category: 'motherboard',
     brand: 'Gigabyte',
     price: 489.99,
-    image: 'https://images.unsplash.com/photo-1616588236780-3f41f0b09439?auto=format&fit=crop&q=80&w=400',
+    image: '/images/media__1782841659897.png',
     specs: {
       socket: 'AM5',
       formFactor: 'E-ATX',
@@ -98,19 +98,19 @@ export const products = [
   },
   {
     id: 'ram-1',
-    name: 'Corsair Dominator Platinum RGB 32GB',
+    name: 'Corsair Dominator Titanium DDR5 32GB',
     category: 'ram',
     brand: 'Corsair',
     price: 189.99,
-    image: 'https://images.unsplash.com/photo-1563683075276-8f244116d405?auto=format&fit=crop&q=80&w=400',
+    image: '/images/media__1782841741353.png',
     specs: {
       type: 'DDR5',
       speed: '6000MHz',
       modules: '2x16GB',
       rgb: true
     },
-    description: 'Premium DDR5 memory with iconic styling.',
-    keywords: ['ram', 'memory', 'corsair', 'ddr5', '32gb', 'rgb']
+    description: 'Premium DDR5 memory with iconic styling and unparalleled performance.',
+    keywords: ['ram', 'memory', 'corsair', 'ddr5', '32gb', 'rgb', 'titanium']
   },
   {
     id: 'case-1',

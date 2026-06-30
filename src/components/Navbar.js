@@ -115,7 +115,6 @@ function Navbar() {
             <Link to="/catalog" style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>Components <ChevronDown size={14} /></Link>
             <Link to="/builder" style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', color: location.pathname === '/builder' ? 'var(--color-accent-primary)' : 'inherit' }}>PC Builds <ChevronDown size={14} /></Link>
             <Link to="/catalog" style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>Monitors <ChevronDown size={14} /></Link>
-            <Link to="/builder" style={{ color: 'var(--color-text-dark)', display: 'flex', alignItems: 'center' }}>Custom PC Quote</Link>
           </nav>
         </div>
       </div>
