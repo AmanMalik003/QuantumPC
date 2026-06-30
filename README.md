@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+<div align="center">
+  <img src="public/favicon.svg" alt="QuantumPC Logo" width="100" />
+  
+  # QuantumPC ⚡
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+  <p>
+    <strong>A premium, high-performance E-Commerce platform for custom gaming PCs and enthusiast components.</strong>
+  </p>
 
-## Available Scripts
+  <p>
+    <a href="https://reactjs.org/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+    <a href="https://reactrouter.com/"><img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" /></a>
+    <a href="https://www.framer.com/motion/"><img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+  </p>
+</div>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Overview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**QuantumPC** is a cutting-edge web application designed for the ultimate PC building and shopping experience. Moving away from generic designs, this project features a highly aesthetic, cyberpunk-inspired high-contrast dark mode with smooth, fluid animations that immediately wow the user. 
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Whether you are browsing for the latest NVIDIA GPUs, AMD Motherboards, or utilizing the interactive PC Builder, the interface is designed to feel fast, responsive, and incredibly premium.
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **🛒 Advanced Component Catalog**: Browse a wide array of gaming PC parts with instant search functionality and keyword filtering.
+- **🛠️ Custom PC Builder**: An interactive module that lets users piece together their dream rig component by component.
+- **🎨 Premium Dark UI**: Custom-built CSS design system prioritizing visual excellence, deep contrast, and vibrant accent colors.
+- **🌊 Fluid Animations**: Integrated with Framer Motion for staggered water-flow scrolling and interactive micro-animations.
+- **📱 Fully Responsive**: Flawless experience across desktops, tablets, and mobile devices.
+- **⚡ Mega Menu Navigation**: Rich, image-driven dropdown menus for an elevated shopping experience.
 
-### `npm run build`
+## 💻 Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Frontend Framework**: [React 18](https://react.dev/)
+- **Routing**: [React Router v6](https://reactrouter.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Styling**: Vanilla CSS3 (Custom Design System, No Tailwind)
+- **State Management**: React Context API (`useReducer` & `useContext`)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+You will need `Node.js` and `npm` installed globally on your machine.
+- [Node.js](https://nodejs.org/en/) (v14.0.0 or higher recommended)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/AmanMalik003/QuantumPC.git
+   cd QuantumPC
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+3. **Start the development server:**
+   ```bash
+   npm start
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Open [http://localhost:3000](http://localhost:3000) to view it in your browser. The page will reload when you make changes.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📁 Project Structure
 
-### Code Splitting
+```text
+QuantumPC/
+├── public/                 # Static assets (images, favicon, index.html)
+└── src/
+    ├── components/         # Reusable UI components (Navbar, Footer, ProductCard)
+    ├── context/            # Global state management (ShopContext)
+    ├── data/               # Mock database (products.js)
+    ├── pages/              # Application routes (Home, Catalog, Builder, Cart)
+    ├── App.js              # Main application router
+    └── index.css           # Global theme variables and base styling
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🤝 Contributing
 
-### Analyzing the Bundle Size
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/AmanMalik003/QuantumPC/issues).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<div align="center">
+  <i>Designed and developed for the modern gamer.</i>
+</div>
