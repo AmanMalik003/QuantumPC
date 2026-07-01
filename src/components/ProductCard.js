@@ -28,7 +28,7 @@ function ProductCard({ product }) {
         </div>
         <h3 style={{ fontSize: '1.125rem', marginBottom: '0.5rem', flexGrow: 1 }}>{product.name}</h3>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '1rem' }}>
-          <span style={{ fontSize: '1.25rem', fontWeight: 'bold' }}>${product.price.toFixed(2)}</span>
+          <span style={{ fontSize: '1.25rem', fontWeight: 'bold' }}>₹{product.price.toFixed(2)}</span>
           <button 
             className="btn btn-primary" 
             style={{ padding: '0.5rem 1rem', fontSize: '0.875rem' }}

@@ -46,7 +46,7 @@ function ProductDetails() {
           </div>
           <h1 style={{ fontSize: '2.5rem', marginBottom: '1rem', lineHeight: 1.1 }}>{product.name}</h1>
           <div style={{ fontSize: '2rem', fontWeight: 'bold', color: 'var(--color-text-primary)', marginBottom: '2rem' }}>
-            ${product.price.toFixed(2)}
+            ₹{product.price.toFixed(2)}
           </div>
 
           <p style={{ fontSize: '1.125rem', color: 'var(--color-text-secondary)', marginBottom: '2rem', lineHeight: 1.6 }}>

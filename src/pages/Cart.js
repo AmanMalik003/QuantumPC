@@ -66,7 +66,7 @@ function Cart() {
                   </div>
 
                   <div style={{ fontSize: '1.25rem', fontWeight: 'bold' }}>
-                    ${(item.price * item.quantity).toFixed(2)}
+                    ₹{(item.price * item.quantity).toFixed(2)}
                   </div>
                 </div>
               ))}
@@ -80,7 +80,7 @@ function Cart() {
               
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem', color: 'var(--color-text-secondary)' }}>
                 <span>Subtotal</span>
-                <span>${cartTotal.toFixed(2)}</span>
+                <span>₹{cartTotal.toFixed(2)}</span>
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem', color: 'var(--color-text-secondary)' }}>
                 <span>Shipping</span>
@@ -88,12 +88,12 @@ function Cart() {
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1.5rem', color: 'var(--color-text-secondary)' }}>
                 <span>Tax (Estimated)</span>
-                <span>${(cartTotal * 0.08).toFixed(2)}</span>
+                <span>₹{(cartTotal * 0.08).toFixed(2)}</span>
               </div>
               
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1.5rem', paddingTop: '1rem', borderTop: '1px solid var(--color-border)', fontSize: '1.25rem', fontWeight: 'bold' }}>
                 <span>Total</span>
-                <span className="text-gradient">${(cartTotal * 1.08).toFixed(2)}</span>
+                <span className="text-gradient">₹{(cartTotal * 1.08).toFixed(2)}</span>
               </div>
 
               <button className="btn btn-primary" style={{ width: '100%', marginBottom: '1rem' }} onClick={() => alert('Checkout simulation complete! This would proceed to a payment gateway.')}>

@@ -86,7 +86,7 @@ function Builder() {
                         <img src={selectedProduct.image} alt={selectedProduct.name} style={{ width: '60px', height: '60px', objectFit: 'contain', backgroundColor: 'white', borderRadius: '4px' }} />
                         <div>
                           <h4 style={{ fontSize: '1.125rem' }}>{selectedProduct.name}</h4>
-                          <span style={{ fontWeight: 'bold', color: 'var(--color-accent-primary)' }}>${selectedProduct.price.toFixed(2)}</span>
+                          <span style={{ fontWeight: 'bold', color: 'var(--color-accent-primary)' }}>₹{selectedProduct.price.toFixed(2)}</span>
                         </div>
                       </div>
                     ) : (
@@ -121,7 +121,7 @@ function Builder() {
             
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem', fontSize: '1.125rem' }}>
               <span>Total:</span>
-              <span style={{ fontWeight: 'bold', color: 'var(--color-accent-primary)' }}>${builderTotal.toFixed(2)}</span>
+              <span style={{ fontWeight: 'bold', color: 'var(--color-accent-primary)' }}>₹{builderTotal.toFixed(2)}</span>
             </div>
             
             <button 
@@ -204,7 +204,7 @@ function Builder() {
                     </div>
                     <div style={{ textAlign: 'right' }}>
                       <div style={{ fontSize: '1.25rem', fontWeight: 'bold', color: 'var(--color-accent-primary)', marginBottom: '1rem' }}>
-                        ${product.price.toFixed(2)}
+                        ₹{product.price.toFixed(2)}
                       </div>
                       <button className="btn btn-primary" onClick={() => handleSelectProduct(product)}>
                         Select
